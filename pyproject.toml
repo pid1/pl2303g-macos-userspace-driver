@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pl2303g-macos-userspace-driver"
+version = "0.1.0"
+description = "Open source userspace driver for Prolific PL2303G USB serial cables on macOS: no kernel or system extension, one Python file on libusb"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "BSD-2-Clause"
+license-files = ["LICENSE"]
+authors = [{ name = "Jonathan Roemer" }]
+keywords = ["pl2303", "pl2303g", "pl2303gc", "prolific", "usb serial", "macos", "libusb", "pyusb", "userspace driver", "067b:23a3"]
+dependencies = ["pyusb>=1.2"]
+
+[project.urls]
+Homepage = "https://pl2303g-macos-userspace-driver.pid1.space/"
+Source = "https://github.com/pid1/pl2303g-macos-userspace-driver"
+
+[project.scripts]
+pl2303g = "pl2303g:main"
+
+[tool.setuptools]
+py-modules = ["pl2303g"]
